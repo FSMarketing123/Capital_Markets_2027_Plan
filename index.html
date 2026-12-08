@@ -585,7 +585,7 @@ h2{font-size:clamp(30px,3.6vw,48px);line-height:1.05;font-weight:700;text-transf
 const AREAS = [
  {id:'creative', t:'Marketing · Creative', area:'Creative', alt:false,
   goal:'Every Capital Markets listing launched on brand in 2 days, using our AI design system',
-  init:[['A named marketing lead for every asset class','Kaylee: Multifamily, MH & RV, Office · Ava: Retail, Mixed-Use, Self-Storage · Samantha: Land, Healthcare, Student Housing · Marcus: Hospitality · Industrial: to be named'],
+  init:[['A named marketing lead for every asset class','Kaylee: Multifamily, MH & RV, Office · Ava: Retail, Mixed-Use, Self-Storage · Sam: Land, Healthcare, Student Housing · Marcus: Hospitality · Courtney: Office & Industrial · Savannah: ISG Multifamily · Daniella: Retail Leasing'],
         ['One template suite per asset class: OM, BOV, flyer, blast, microsite','Built once per asset class, kept in StreetStudio, reused on every deal'],
         ['Every package built on the Franklin Street AI design system','Brand colors, type and templates built into Claude and StreetStudio, so every OM, flyer and microsite comes out on brand; legacy InDesign files rebuilt on it'],
         ['Package QC on every release','Checks each package against rent rolls, ARGUS exports and lease abstracts']],
@@ -620,8 +620,8 @@ const AREAS = [
   m:[['[250K]','Total event impressions'],['$[50]','Cost per 1,000 impressions'],['[100]','Qualified meetings from events']]},
  {id:'growth', t:'Team Training & Improvements', area:'Team Training', alt:true,
   goal:'A trained Streetwise lead for every asset class by Q[1], and [24] team trainings that build AI, asset-class and leadership skills',
-  init:[['Kaylee, Ava and Samantha become Marketing Leads by asset class','New title: Marketing Lead, Multi-Asset Class'],
-        ['Beth and Anna move into new roles','Beth: Senior Creative Services Manager · Anna: Creative Solutions Manager'],
+  init:[['Kaylee, Ava and Sam become Marketing Leads by asset class','New title: Marketing Lead, Multi-Asset Class'],
+        ['Beth and Anna move into new roles','Beth: Creative Services Manager · Anna: Creative Solutions Manager'],
         ['Quarterly AI skills workshops and asset-class deep dives','Email blasts, microsites and package QC; market and buyer-pool knowledge'],
         ['Leadership development for new leads','Supports the 2027 culture and leadership pillar']],
   m:[['100%','Asset classes with a named lead'],['[24]','Team trainings held'],['[8] / 10','Team engagement score']]},
@@ -633,11 +633,11 @@ const AREAS = [
         ['Clear communication through the handoff, including HWE','Brokers know who supports them and how to request work; HWE projects get a dedicated contact and status updates']],
   m:[['100%','Marketing requests moved from Client Services'],['[95]%','Requests delivered on time'],['[9] / 10','Broker satisfaction']]}
 ];
-const TL = [['Marketing',['Baselines set, templates locked, Industrial lead named','PIXEL Chat live in Frankie V3, microsites expand','HWE templates rebuilt on the FS brand','KPI review, 2028 plan']],
+const TL = [['Marketing',['Baselines set, templates locked, asset-class leads in place','PIXEL Chat live in Frankie V3, microsites expand','HWE templates rebuilt on the FS brand','KPI review, 2028 plan']],
  ['PR & Comms',['Media calendar, newsletter relaunch','Broker LinkedIn program live','Mid-year market reports','Awards, year-end recap']],
  ['Events',['Calendar confirmed, event kit built','Conferences and local gatherings','Signature investor event','Client appreciation, ROI review']],
  ['Team & brokers',['Leads in place; Client Services marketing requests move to Streetwise','StreetStudio broker training starts','Asset-class deep dives','Leadership and training review']]];
-const DEC = [['Approve the lead structure','Asset-class leads and new titles for the Streetwise team.'],['Name an Industrial lead','The last Capital Markets asset class without one.'],['Confirm the event calendar','Signature events and conferences for 2027.'],['Choose a PR owner','In-house, or an outside agency.'],['Approve the budget','Creative, AI tools, automation, PR and events lines.'],['Confirm the targets','Review the recommended 2027 targets on each slide.']];
+const DEC = [['Approve the lead structure','Asset-class leads and new titles for the Streetwise team.'],['Confirm the event calendar','Signature events and conferences for 2027.'],['Choose a PR owner','In-house, or an outside agency.'],['Approve the budget','Creative, AI tools, automation, PR and events lines.'],['Confirm the targets','Review the recommended 2027 targets on each slide.']];
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ph = (text, key) => { let i = 0; return text.replace(/\[([^\]]*)\]/g, (m, d) => `<span class="ph" contenteditable="plaintext-only" spellcheck="false" role="textbox" aria-label="Target" data-d="${d}" data-k="${key}-${i++}"></span>`); };
